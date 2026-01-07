@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+
+# Streamlit
+.streamlit/
+
+# OS / Editor
+.DS_Store
+.vscode/
+.vscode-remote/
+
+# Logs / temp
+*.log
+.cache/
+
+# Jupyter
+.ipynb_checkpoints/
