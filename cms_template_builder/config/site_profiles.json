@@ -1,0 +1,12 @@
+{
+  "default": {
+    "enable_clicks": false,
+    "click_selectors": [],
+    "notes": "Fallback profile for all sites"
+  },
+  "sharafdg": {
+    "enable_clicks": false,
+    "click_selectors": [],
+    "notes": "SharafDG-specific expand/click rules will go here"
+  }
+}
