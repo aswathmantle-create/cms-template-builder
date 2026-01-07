@@ -22,3 +22,8 @@ venv/
 
 # Jupyter
 .ipynb_checkpoints/
+*
+*
+*
+!cms_template_builder/
+!.gitignore
